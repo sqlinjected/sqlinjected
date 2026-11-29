@@ -50,8 +50,8 @@ ablation showing where the model helps and where it doesn't.
   turns a Sega Saturn racing wheel into an XInput controller
 - **[glock](https://github.com/sqlinjected/glock)**: keeps the mouse on the game
   screen in dual-monitor setups
+- **[seed](https://github.com/sqlinjected/seed)**: Discord server setup automator
 - Discord optimization program
-- seed Discord server setup automator
 - A local web UI for evtx-triage: drop in logs, get a findings timeline
 
 ### Working in
