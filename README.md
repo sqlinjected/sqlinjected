@@ -1,10 +1,9 @@
 ## sqlinjected
 
 DFIR and Windows internals. I build small tools that read what a Windows machine
-is actually doing: event logs, services, registry. I'm interested in what holds up
-under testing, not what sounds good.
+is actually doing: event logs, services, registry.
 
-### Projects
+### Highlighted Projects
 
 <p align="center">
   <a href="https://github.com/sqlinjected/evtx"><img alt="EVTX Triage" src="https://img.shields.io/badge/EVTX%20Triage-30363D?logo=github&logoColor=white"></a>
@@ -56,7 +55,7 @@ ablation showing where the model helps and where it doesn't.
 
 ### Working in
 
-`Python` `Lua` `SQL` `CSS` `JS` `C#`
+`Python` `Lua` `SQL` `CSS` `JS` `C#` `Rust`
 
 ### Stats
 
