@@ -28,6 +28,7 @@ ablation showing where the model helps and where it doesn't.
 **[ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil)** <img alt="stars" src="https://img.shields.io/github/stars/ChrisTitusTech/winutil?style=flat&label=%E2%98%85&color=30363D">
 - [#5251](https://github.com/ChrisTitusTech/winutil/pull/5251) fix: prevent FOSS badges from clipping
 - [#5253](https://github.com/ChrisTitusTech/winutil/pull/5253) fix(tweaks): update classic context menu registry workaround
+- [#5282](https://github.com/ChrisTitusTech/winutil/pull/5282) fix(tweaks): restore folder views on Explorer Auto Discovery undo
 
 **[wbp318/github-leaderboard](https://github.com/wbp318/github-leaderboard)** <img alt="stars" src="https://img.shields.io/github/stars/wbp318/github-leaderboard?style=flat&label=%E2%98%85&color=30363D">
 - [#11](https://github.com/wbp318/github-leaderboard/pull/11) fix: support shareable leaderboard view URLs
